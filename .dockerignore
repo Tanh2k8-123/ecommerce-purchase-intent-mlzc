@@ -1,0 +1,15 @@
+.venv/
+.git/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+data/
+docs/
+k8s/
+tests/
+notebook.ipynb
+train.py
+test.py
+README.md
+

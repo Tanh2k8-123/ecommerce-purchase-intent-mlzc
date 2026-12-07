@@ -1,0 +1,17 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw downloaded archives (cleaned CSV is committed for 100% reproducibility)
+data/raw/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.env
+

@@ -1,0 +1,36 @@
+{
+  "source_url": "https://archive.ics.uci.edu/static/public/468/online+shoppers+purchasing+intention+dataset.zip",
+  "archive_member": "online_shoppers_intention.csv",
+  "archive_sha256": "2972e6184d3ad7beaaa831d9fc2b059dc3ee29df69d1ec593c466a5cd8485d14",
+  "raw_rows": 12330,
+  "missing_values_raw": 0,
+  "exact_duplicate_rows": 125,
+  "feature_duplicate_rows": 125,
+  "label_conflicts_on_identical_features": 0,
+  "clean_rows": 12205,
+  "columns": [
+    "administrative",
+    "administrative_duration",
+    "informational",
+    "informational_duration",
+    "product_related",
+    "product_related_duration",
+    "bounce_rates",
+    "exit_rates",
+    "page_values",
+    "special_day",
+    "month",
+    "operating_systems",
+    "browser",
+    "region",
+    "traffic_type",
+    "visitor_type",
+    "weekend",
+    "revenue"
+  ],
+  "target_distribution": {
+    "no_purchase_0": 10297,
+    "purchase_1": 1908,
+    "positive_rate": 0.1563
+  }
+}

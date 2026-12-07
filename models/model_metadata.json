@@ -1,0 +1,236 @@
+{
+  "model_name": "LightGBM (leaves=15, lr=0.03, mcs=40) + Clickstream Features",
+  "dataset": "UCI Online Shoppers Purchasing Intention (ID 468, deduplicated)",
+  "split": {
+    "train": 7323,
+    "val": 2441,
+    "test": 2441,
+    "seed": 42
+  },
+  "hyperparameters": {
+    "n_estimators": 300,
+    "num_leaves": 15,
+    "learning_rate": 0.03,
+    "min_child_samples": 40,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8
+  },
+  "optimal_threshold": 0.45,
+  "cv5_roc_auc_mean": 0.9324,
+  "cv5_roc_auc_std": 0.0059,
+  "cv5_pr_auc_mean": 0.7539,
+  "cv5_pr_auc_std": 0.0214,
+  "val_metrics": {
+    "threshold": 0.45,
+    "roc_auc": 0.918,
+    "pr_auc": 0.7222,
+    "f1": 0.6612,
+    "precision": 0.6835,
+    "recall": 0.6404,
+    "accuracy": 0.8976,
+    "confusion_matrix": {
+      "tn": 1947,
+      "fp": 113,
+      "fn": 137,
+      "tp": 244
+    }
+  },
+  "test_metrics": {
+    "threshold": 0.45,
+    "roc_auc": 0.9364,
+    "pr_auc": 0.7515,
+    "f1": 0.6712,
+    "precision": 0.6917,
+    "recall": 0.6518,
+    "accuracy": 0.9,
+    "confusion_matrix": {
+      "tn": 1948,
+      "fp": 111,
+      "fn": 133,
+      "tp": 249
+    }
+  },
+  "top_features": [
+    {
+      "feature": "exit_rates",
+      "importance": 351
+    },
+    {
+      "feature": "page_values",
+      "importance": 316
+    },
+    {
+      "feature": "product_page_share",
+      "importance": 314
+    },
+    {
+      "feature": "exit_minus_bounce",
+      "importance": 292
+    },
+    {
+      "feature": "administrative_duration",
+      "importance": 276
+    },
+    {
+      "feature": "bounce_rates",
+      "importance": 225
+    },
+    {
+      "feature": "avg_product_time_per_page",
+      "importance": 225
+    },
+    {
+      "feature": "total_pages",
+      "importance": 214
+    },
+    {
+      "feature": "product_related_duration",
+      "importance": 182
+    },
+    {
+      "feature": "total_duration",
+      "importance": 172
+    }
+  ],
+  "threshold_curve_test": [
+    {
+      "threshold": 0.2,
+      "roc_auc": 0.9364,
+      "pr_auc": 0.7515,
+      "f1": 0.6745,
+      "precision": 0.5694,
+      "recall": 0.8272,
+      "accuracy": 0.8751,
+      "confusion_matrix": {
+        "tn": 1820,
+        "fp": 239,
+        "fn": 66,
+        "tp": 316
+      }
+    },
+    {
+      "threshold": 0.3,
+      "roc_auc": 0.9364,
+      "pr_auc": 0.7515,
+      "f1": 0.6896,
+      "precision": 0.6299,
+      "recall": 0.7618,
+      "accuracy": 0.8927,
+      "confusion_matrix": {
+        "tn": 1888,
+        "fp": 171,
+        "fn": 91,
+        "tp": 291
+      }
+    },
+    {
+      "threshold": 0.35,
+      "roc_auc": 0.9364,
+      "pr_auc": 0.7515,
+      "f1": 0.6782,
+      "precision": 0.6432,
+      "recall": 0.7173,
+      "accuracy": 0.8935,
+      "confusion_matrix": {
+        "tn": 1907,
+        "fp": 152,
+        "fn": 108,
+        "tp": 274
+      }
+    },
+    {
+      "threshold": 0.4,
+      "roc_auc": 0.9364,
+      "pr_auc": 0.7515,
+      "f1": 0.6848,
+      "precision": 0.676,
+      "recall": 0.6937,
+      "accuracy": 0.9,
+      "confusion_matrix": {
+        "tn": 1932,
+        "fp": 127,
+        "fn": 117,
+        "tp": 265
+      }
+    },
+    {
+      "threshold": 0.45,
+      "roc_auc": 0.9364,
+      "pr_auc": 0.7515,
+      "f1": 0.6712,
+      "precision": 0.6917,
+      "recall": 0.6518,
+      "accuracy": 0.9,
+      "confusion_matrix": {
+        "tn": 1948,
+        "fp": 111,
+        "fn": 133,
+        "tp": 249
+      }
+    },
+    {
+      "threshold": 0.5,
+      "roc_auc": 0.9364,
+      "pr_auc": 0.7515,
+      "f1": 0.6592,
+      "precision": 0.7033,
+      "recall": 0.6204,
+      "accuracy": 0.8996,
+      "confusion_matrix": {
+        "tn": 1959,
+        "fp": 100,
+        "fn": 145,
+        "tp": 237
+      }
+    },
+    {
+      "threshold": 0.6,
+      "roc_auc": 0.9364,
+      "pr_auc": 0.7515,
+      "f1": 0.6347,
+      "precision": 0.7765,
+      "recall": 0.5366,
+      "accuracy": 0.9033,
+      "confusion_matrix": {
+        "tn": 2000,
+        "fp": 59,
+        "fn": 177,
+        "tp": 205
+      }
+    },
+    {
+      "threshold": 0.7,
+      "roc_auc": 0.9364,
+      "pr_auc": 0.7515,
+      "f1": 0.5626,
+      "precision": 0.8159,
+      "recall": 0.4293,
+      "accuracy": 0.8955,
+      "confusion_matrix": {
+        "tn": 2022,
+        "fp": 37,
+        "fn": 218,
+        "tp": 164
+      }
+    },
+    {
+      "threshold": 0.75,
+      "roc_auc": 0.9364,
+      "pr_auc": 0.7515,
+      "f1": 0.5172,
+      "precision": 0.8363,
+      "recall": 0.3743,
+      "accuracy": 0.8906,
+      "confusion_matrix": {
+        "tn": 2031,
+        "fp": 28,
+        "fn": 239,
+        "tp": 143
+      }
+    }
+  ],
+  "train_seconds": 1.69,
+  "cpu_latency_ms_per_session": 10.99,
+  "artifact_path": "models/purchase_intent_model.bin",
+  "artifact_size_mb": 0.512
+}
